@@ -1,0 +1,52 @@
+# Trading Engine - Python Dependencies
+# Python 3.11-3.13 (pre-built wheel versions for better compatibility)
+
+# Core dependencies
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+
+# Web Framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+
+# Data Processing (Updated for Python 3.13 compatibility)
+pandas>=2.1.4
+numpy>=1.26.0
+pandas-ta>=0.3.14
+
+# Financial Data
+yfinance>=0.2.32
+
+# Backtesting
+backtrader>=1.9.78
+
+# Database
+sqlalchemy>=2.0.23
+psycopg2-binary>=2.9.9
+
+# Task Scheduling
+APScheduler>=3.10.4
+
+# Logging & Monitoring
+python-json-logger>=2.0.7
+
+# API Documentation
+Pygments>=2.17.2
+
+# Development & Testing
+pytest>=7.4.3
+pytest-asyncio>=0.23.2
+pytest-cov>=4.1.0
+black>=23.12.1
+flake8>=6.1.0
+isort>=5.13.2
+mypy>=1.7.1
+
+# Production Server
+gunicorn>=21.2.0
+
+# Additional utilities
+requests>=2.31.0
+python-dateutil>=2.8.2
+pytz>=2023.3
